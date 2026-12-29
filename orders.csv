@@ -1,0 +1,201 @@
+order_id,order_date,supplier,category,amount,contract,promised_date,received_date
+PO001,2025-12-03,Steelfield Co,Raw materials,5170,Yes,2025-12-13,2025-12-13
+PO002,2025-12-08,Carton Peak,Packaging,1870,No,2025-12-15,2025-12-15
+PO003,2025-12-10,Harbor Haul,Logistics,3810,No,2025-12-17,2025-12-19
+PO004,2025-12-10,Northbox Ltd,Packaging,5440,Yes,2025-12-28,2025-12-27
+PO005,2025-12-10,Swiftlane Freight,Logistics,4080,Yes,2025-12-22,2025-12-22
+PO006,2025-12-11,Polymer Oak,Raw materials,5680,Yes,2025-12-22,2025-12-21
+PO007,2025-12-15,Northbox Ltd,Packaging,2900,Yes,2025-12-25,2025-12-25
+PO008,2025-12-15,Swiftlane Freight,Logistics,2180,Yes,2025-12-20,2025-12-20
+PO009,2025-12-15,Northbox Ltd,Packaging,5660,Yes,2026-01-03,2026-01-01
+PO010,2025-12-21,Swiftlane Freight,Logistics,4260,Yes,2026-01-07,2026-01-06
+PO011,2025-12-22,Northbox Ltd,Packaging,3000,No,2026-01-06,2026-01-06
+PO012,2025-12-30,Northbox Ltd,Packaging,4940,No,2026-01-05,2026-01-05
+PO013,2026-01-01,Polymer Oak,Raw materials,3720,Yes,2026-01-14,2026-01-14
+PO014,2026-01-01,Paperbay,Office supplies,200,No,2026-01-18,2026-01-17
+PO015,2026-01-02,Northbox Ltd,Packaging,3280,Yes,2026-01-08,2026-01-08
+PO016,2026-01-02,Steelfield Co,Raw materials,9500,Yes,2026-01-15,2026-01-14
+PO017,2026-01-07,Harbor Haul,Logistics,3500,Yes,2026-01-13,2026-01-12
+PO018,2026-01-07,Deskline,Office supplies,700,Yes,2026-01-12,2026-01-12
+PO019,2026-01-13,Harbor Haul,Logistics,3130,Yes,2026-01-24,2026-01-25
+PO020,2026-01-13,Polymer Oak,Raw materials,3930,Yes,2026-01-20,2026-01-21
+PO021,2026-01-13,Deskline,Office supplies,1150,Yes,2026-01-27,2026-01-27
+PO022,2026-01-14,Northbox Ltd,Packaging,2380,Yes,2026-01-31,2026-01-29
+PO023,2026-01-15,Paperbay,Office supplies,290,Yes,2026-01-24,2026-02-02
+PO024,2026-01-17,Steelfield Co,Raw materials,16840,Yes,2026-01-26,2026-01-26
+PO025,2026-01-18,Carton Peak,Packaging,3490,No,2026-01-30,2026-01-31
+PO026,2026-01-20,Northbox Ltd,Packaging,2160,Yes,2026-01-28,2026-01-26
+PO027,2026-01-22,Steelfield Co,Raw materials,15430,Yes,2026-01-27,2026-01-27
+PO028,2026-01-23,Paperbay,Office supplies,720,Yes,2026-02-11,2026-02-11
+PO029,2026-01-24,Carton Peak,Packaging,3870,Yes,2026-02-13,2026-02-13
+PO030,2026-01-27,Harbor Haul,Logistics,2050,Yes,2026-02-07,2026-02-15
+PO031,2026-01-31,Harbor Haul,Logistics,3220,No,2026-02-07,2026-02-06
+PO032,2026-01-31,Polymer Oak,Raw materials,10850,Yes,2026-02-11,2026-02-14
+PO033,2026-02-01,Swiftlane Freight,Logistics,2590,Yes,2026-02-15,2026-02-15
+PO034,2026-02-01,Northbox Ltd,Packaging,920,Yes,2026-02-21,2026-02-21
+PO035,2026-02-04,Northbox Ltd,Packaging,3020,Yes,2026-02-18,2026-02-17
+PO036,2026-02-05,Carton Peak,Packaging,2870,Yes,2026-02-13,2026-02-13
+PO037,2026-02-05,Bluekey IT,IT services,4690,No,2026-02-25,2026-03-05
+PO038,2026-02-06,Polymer Oak,Raw materials,3780,No,2026-02-25,2026-02-23
+PO039,2026-02-06,Steelfield Co,Raw materials,8290,Yes,2026-02-17,2026-02-19
+PO040,2026-02-09,Harbor Haul,Logistics,1420,No,2026-02-22,2026-02-22
+PO041,2026-02-09,Swiftlane Freight,Logistics,3980,Yes,2026-02-22,2026-02-21
+PO042,2026-02-10,Steelfield Co,Raw materials,8730,Yes,2026-03-02,2026-03-02
+PO043,2026-02-11,Paperbay,Office supplies,100,No,2026-03-02,2026-03-02
+PO044,2026-02-12,Bluekey IT,IT services,5760,Yes,2026-02-27,2026-02-26
+PO045,2026-02-13,Steelfield Co,Raw materials,4030,Yes,2026-02-28,2026-02-28
+PO046,2026-02-15,Harbor Haul,Logistics,1700,No,2026-03-01,2026-03-03
+PO047,2026-02-15,Swiftlane Freight,Logistics,2910,Yes,2026-02-22,2026-02-20
+PO048,2026-02-16,Paperbay,Office supplies,450,No,2026-03-01,2026-03-06
+PO049,2026-02-16,Bluekey IT,IT services,8000,No,2026-02-28,2026-02-26
+PO050,2026-02-18,Steelfield Co,Raw materials,14460,Yes,2026-03-06,2026-03-04
+PO051,2026-02-18,Deskline,Office supplies,220,No,2026-03-07,2026-03-07
+PO052,2026-02-20,Northbox Ltd,Packaging,1620,Yes,2026-03-10,2026-03-10
+PO053,2026-02-21,Polymer Oak,Raw materials,9590,No,2026-03-13,2026-03-22
+PO054,2026-02-22,Datanest,IT services,2300,Yes,2026-03-12,2026-03-11
+PO055,2026-02-26,Carton Peak,Packaging,1800,No,2026-03-11,2026-03-11
+PO056,2026-02-27,Swiftlane Freight,Logistics,2440,Yes,2026-03-16,2026-03-19
+PO057,2026-03-02,Northbox Ltd,Packaging,1560,Yes,2026-03-22,2026-03-20
+PO058,2026-03-03,Bluekey IT,IT services,4900,No,2026-03-22,2026-03-22
+PO059,2026-03-04,Datanest,IT services,3490,Yes,2026-03-19,2026-03-18
+PO060,2026-03-08,Harbor Haul,Logistics,1920,Yes,2026-03-19,2026-03-17
+PO061,2026-03-10,Paperbay,Office supplies,590,No,2026-03-21,2026-03-20
+PO062,2026-03-11,Steelfield Co,Raw materials,5270,Yes,2026-03-27,2026-03-27
+PO063,2026-03-13,Bluekey IT,IT services,2440,Yes,2026-03-25,2026-03-23
+PO064,2026-03-13,Harbor Haul,Logistics,2910,No,2026-03-18,2026-03-25
+PO065,2026-03-14,Harbor Haul,Logistics,4330,No,2026-04-03,2026-04-01
+PO066,2026-03-19,Swiftlane Freight,Logistics,900,Yes,2026-04-07,2026-04-07
+PO067,2026-03-19,Paperbay,Office supplies,230,Yes,2026-03-28,2026-03-28
+PO068,2026-03-19,Deskline,Office supplies,1320,Yes,2026-03-25,2026-03-28
+PO069,2026-03-23,Swiftlane Freight,Logistics,2090,Yes,2026-03-29,2026-03-28
+PO070,2026-03-25,Bluekey IT,IT services,2810,Yes,2026-04-12,2026-04-12
+PO071,2026-03-28,Northbox Ltd,Packaging,1810,Yes,2026-04-08,2026-04-08
+PO072,2026-04-03,Bluekey IT,IT services,7650,Yes,2026-04-17,2026-04-16
+PO073,2026-04-03,Harbor Haul,Logistics,2310,No,2026-04-15,2026-04-15
+PO074,2026-04-06,Deskline,Office supplies,780,Yes,2026-04-24,2026-04-23
+PO075,2026-04-07,Paperbay,Office supplies,170,Yes,2026-04-27,2026-04-25
+PO076,2026-04-08,Steelfield Co,Raw materials,5660,Yes,2026-04-26,2026-04-26
+PO077,2026-04-09,Polymer Oak,Raw materials,8040,Yes,2026-04-24,2026-04-23
+PO078,2026-04-12,Bluekey IT,IT services,8480,Yes,2026-04-17,2026-04-17
+PO079,2026-04-12,Northbox Ltd,Packaging,2900,Yes,2026-04-23,2026-04-23
+PO080,2026-04-12,Swiftlane Freight,Logistics,2080,Yes,2026-04-25,2026-04-24
+PO081,2026-04-15,Carton Peak,Packaging,1050,No,2026-05-05,2026-05-05
+PO082,2026-04-18,Northbox Ltd,Packaging,5760,Yes,2026-04-24,2026-04-24
+PO083,2026-04-19,Northbox Ltd,Packaging,4820,Yes,2026-04-24,2026-04-24
+PO084,2026-04-21,Datanest,IT services,5250,Yes,2026-04-27,2026-04-25
+PO085,2026-04-21,Northbox Ltd,Packaging,4010,Yes,2026-04-28,2026-04-27
+PO086,2026-04-22,Steelfield Co,Raw materials,7900,Yes,2026-05-11,2026-05-18
+PO087,2026-04-29,Polymer Oak,Raw materials,11590,Yes,2026-05-14,2026-05-14
+PO088,2026-05-01,Paperbay,Office supplies,100,Yes,2026-05-08,2026-05-08
+PO089,2026-05-05,Northbox Ltd,Packaging,2920,Yes,2026-05-19,2026-05-17
+PO090,2026-05-11,Swiftlane Freight,Logistics,1340,Yes,2026-05-31,2026-06-09
+PO091,2026-05-13,Swiftlane Freight,Logistics,3180,Yes,2026-05-29,2026-05-27
+PO092,2026-05-16,Paperbay,Office supplies,130,No,2026-05-28,2026-05-26
+PO093,2026-05-16,Paperbay,Office supplies,150,No,2026-06-04,2026-06-05
+PO094,2026-05-16,Paperbay,Office supplies,420,Yes,2026-05-23,2026-05-22
+PO095,2026-05-17,Steelfield Co,Raw materials,11430,Yes,2026-05-23,2026-05-22
+PO096,2026-05-19,Polymer Oak,Raw materials,5820,Yes,2026-05-26,2026-05-30
+PO097,2026-05-20,Polymer Oak,Raw materials,4090,Yes,2026-06-08,2026-06-06
+PO098,2026-05-23,Paperbay,Office supplies,420,No,2026-06-12,2026-06-10
+PO099,2026-05-23,Deskline,Office supplies,610,Yes,2026-06-06,2026-06-06
+PO100,2026-05-29,Carton Peak,Packaging,3600,Yes,2026-06-13,2026-06-13
+PO101,2026-05-31,Carton Peak,Packaging,3120,Yes,2026-06-10,2026-06-10
+PO102,2026-06-01,Steelfield Co,Raw materials,17300,Yes,2026-06-16,2026-06-14
+PO103,2026-06-06,Steelfield Co,Raw materials,6150,No,2026-06-19,2026-06-19
+PO104,2026-06-06,Swiftlane Freight,Logistics,1390,Yes,2026-06-25,2026-06-28
+PO105,2026-06-15,Harbor Haul,Logistics,2830,No,2026-06-27,2026-06-27
+PO106,2026-06-17,Steelfield Co,Raw materials,10010,Yes,2026-06-30,2026-06-29
+PO107,2026-06-19,Northbox Ltd,Packaging,2830,Yes,2026-06-29,2026-06-29
+PO108,2026-06-21,Polymer Oak,Raw materials,5880,No,2026-07-02,2026-06-30
+PO109,2026-06-22,Polymer Oak,Raw materials,5570,No,2026-07-04,2026-07-04
+PO110,2026-06-24,Swiftlane Freight,Logistics,4240,Yes,2026-06-30,2026-07-08
+PO111,2026-06-25,Deskline,Office supplies,740,No,2026-07-11,2026-07-16
+PO112,2026-06-26,Bluekey IT,IT services,3880,Yes,2026-07-07,2026-07-07
+PO113,2026-07-02,Swiftlane Freight,Logistics,1280,Yes,2026-07-12,2026-07-11
+PO114,2026-07-03,Harbor Haul,Logistics,4100,No,2026-07-11,2026-07-10
+PO115,2026-07-04,Bluekey IT,IT services,3720,Yes,2026-07-19,2026-07-19
+PO116,2026-07-04,Northbox Ltd,Packaging,3410,Yes,2026-07-15,2026-07-14
+PO117,2026-07-05,Paperbay,Office supplies,620,No,2026-07-15,2026-07-15
+PO118,2026-07-08,Datanest,IT services,3080,Yes,2026-07-28,2026-07-28
+PO119,2026-07-09,Paperbay,Office supplies,620,Yes,2026-07-26,2026-07-26
+PO120,2026-07-11,Paperbay,Office supplies,780,Yes,2026-07-21,2026-07-20
+PO121,2026-07-11,Polymer Oak,Raw materials,7190,No,2026-07-25,2026-07-25
+PO122,2026-07-14,Polymer Oak,Raw materials,6190,Yes,2026-07-30,2026-07-30
+PO123,2026-07-14,Northbox Ltd,Packaging,4520,Yes,2026-07-31,2026-07-31
+PO124,2026-07-15,Harbor Haul,Logistics,730,Yes,2026-07-25,2026-07-25
+PO125,2026-07-15,Northbox Ltd,Packaging,4950,Yes,2026-07-31,2026-07-31
+PO126,2026-07-18,Northbox Ltd,Packaging,2130,Yes,2026-07-27,2026-07-25
+PO127,2026-07-20,Carton Peak,Packaging,950,Yes,2026-08-05,2026-08-05
+PO128,2026-07-20,Carton Peak,Packaging,1240,Yes,2026-07-30,2026-07-30
+PO129,2026-07-23,Polymer Oak,Raw materials,4110,Yes,2026-08-03,2026-08-03
+PO130,2026-07-23,Northbox Ltd,Packaging,5740,Yes,2026-08-09,2026-08-09
+PO131,2026-07-26,Northbox Ltd,Packaging,3070,Yes,2026-08-06,2026-08-06
+PO132,2026-07-27,Carton Peak,Packaging,3390,Yes,2026-08-13,2026-08-13
+PO133,2026-07-28,Northbox Ltd,Packaging,4720,Yes,2026-08-06,2026-08-06
+PO134,2026-07-31,Polymer Oak,Raw materials,3420,No,2026-08-06,2026-08-05
+PO135,2026-07-31,Northbox Ltd,Packaging,2000,Yes,2026-08-19,2026-08-18
+PO136,2026-08-02,Paperbay,Office supplies,630,Yes,2026-08-14,2026-08-13
+PO137,2026-08-02,Harbor Haul,Logistics,2980,No,2026-08-12,2026-08-20
+PO138,2026-08-05,Carton Peak,Packaging,2880,Yes,2026-08-24,2026-08-22
+PO139,2026-08-07,Steelfield Co,Raw materials,12190,Yes,2026-08-16,2026-08-15
+PO140,2026-08-11,Polymer Oak,Raw materials,3930,No,2026-08-17,2026-08-20
+PO141,2026-08-14,Polymer Oak,Raw materials,3840,No,2026-08-29,2026-08-29
+PO142,2026-08-14,Northbox Ltd,Packaging,1350,Yes,2026-08-31,2026-08-31
+PO143,2026-08-16,Paperbay,Office supplies,130,No,2026-08-24,2026-08-22
+PO144,2026-08-17,Deskline,Office supplies,880,No,2026-08-27,2026-08-27
+PO145,2026-08-17,Swiftlane Freight,Logistics,1230,Yes,2026-08-30,2026-09-04
+PO146,2026-08-18,Swiftlane Freight,Logistics,3230,Yes,2026-09-07,2026-09-12
+PO147,2026-08-19,Northbox Ltd,Packaging,5980,Yes,2026-09-04,2026-09-07
+PO148,2026-08-20,Northbox Ltd,Packaging,4930,Yes,2026-09-02,2026-08-31
+PO149,2026-08-20,Polymer Oak,Raw materials,4720,No,2026-09-02,2026-09-11
+PO150,2026-08-21,Steelfield Co,Raw materials,4990,Yes,2026-09-06,2026-09-04
+PO151,2026-08-21,Paperbay,Office supplies,810,No,2026-08-29,2026-08-27
+PO152,2026-08-22,Carton Peak,Packaging,2400,Yes,2026-09-07,2026-09-06
+PO153,2026-08-22,Northbox Ltd,Packaging,4180,Yes,2026-09-10,2026-09-10
+PO154,2026-08-23,Deskline,Office supplies,900,No,2026-09-05,2026-09-04
+PO155,2026-08-25,Swiftlane Freight,Logistics,4650,Yes,2026-08-31,2026-08-30
+PO156,2026-08-26,Carton Peak,Packaging,3650,No,2026-09-13,2026-09-13
+PO157,2026-08-27,Swiftlane Freight,Logistics,1570,Yes,2026-09-02,2026-09-03
+PO158,2026-08-29,Northbox Ltd,Packaging,4430,Yes,2026-09-14,2026-09-12
+PO159,2026-08-30,Swiftlane Freight,Logistics,3880,Yes,2026-09-08,2026-09-16
+PO160,2026-08-31,Deskline,Office supplies,550,Yes,2026-09-12,2026-09-10
+PO161,2026-09-01,Paperbay,Office supplies,220,Yes,2026-09-10,2026-09-09
+PO162,2026-09-05,Bluekey IT,IT services,5610,No,2026-09-10,2026-09-19
+PO163,2026-09-07,Steelfield Co,Raw materials,11170,Yes,2026-09-26,2026-09-24
+PO164,2026-09-07,Polymer Oak,Raw materials,5540,Yes,2026-09-12,2026-09-21
+PO165,2026-09-10,Carton Peak,Packaging,620,Yes,2026-09-22,2026-09-24
+PO166,2026-09-11,Datanest,IT services,1120,No,2026-09-22,2026-09-22
+PO167,2026-09-11,Swiftlane Freight,Logistics,3550,Yes,2026-09-29,2026-09-29
+PO168,2026-09-13,Datanest,IT services,6200,Yes,2026-09-27,2026-09-25
+PO169,2026-09-13,Steelfield Co,Raw materials,15020,Yes,2026-10-01,2026-09-29
+PO170,2026-09-14,Steelfield Co,Raw materials,5640,Yes,2026-10-03,2026-10-03
+PO171,2026-09-19,Paperbay,Office supplies,430,Yes,2026-09-25,2026-09-24
+PO172,2026-09-25,Deskline,Office supplies,280,Yes,2026-10-13,2026-10-12
+PO173,2026-09-27,Paperbay,Office supplies,470,No,2026-10-08,2026-10-17
+PO174,2026-09-29,Paperbay,Office supplies,110,Yes,2026-10-11,2026-10-11
+PO175,2026-10-02,Paperbay,Office supplies,300,No,2026-10-17,2026-10-15
+PO176,2026-10-07,Datanest,IT services,4360,No,2026-10-24,2026-10-22
+PO177,2026-10-08,Steelfield Co,Raw materials,13660,Yes,2026-10-13,2026-10-11
+PO178,2026-10-10,Swiftlane Freight,Logistics,4610,Yes,2026-10-24,2026-10-22
+PO179,2026-10-10,Polymer Oak,Raw materials,9370,Yes,2026-10-20,2026-10-21
+PO180,2026-10-13,Northbox Ltd,Packaging,1940,Yes,2026-10-23,2026-10-23
+PO181,2026-10-16,Northbox Ltd,Packaging,1090,Yes,2026-10-25,2026-10-25
+PO182,2026-10-22,Steelfield Co,Raw materials,5380,Yes,2026-10-29,2026-10-28
+PO183,2026-10-26,Steelfield Co,Raw materials,8080,Yes,2026-11-02,2026-10-31
+PO184,2026-10-29,Bluekey IT,IT services,2590,Yes,2026-11-09,2026-11-09
+PO185,2026-11-01,Deskline,Office supplies,370,No,2026-11-15,2026-11-15
+PO186,2026-11-02,Swiftlane Freight,Logistics,1400,Yes,2026-11-13,2026-11-12
+PO187,2026-11-04,Deskline,Office supplies,1230,Yes,2026-11-20,2026-11-19
+PO188,2026-11-04,Deskline,Office supplies,270,No,2026-11-20,2026-11-18
+PO189,2026-11-05,Deskline,Office supplies,880,No,2026-11-10,2026-11-10
+PO190,2026-11-07,Polymer Oak,Raw materials,7460,Yes,2026-11-15,2026-11-15
+PO191,2026-11-08,Steelfield Co,Raw materials,15010,Yes,2026-11-15,2026-11-14
+PO192,2026-11-09,Steelfield Co,Raw materials,7480,Yes,2026-11-20,2026-11-20
+PO193,2026-11-12,Carton Peak,Packaging,520,Yes,2026-11-20,2026-11-20
+PO194,2026-11-15,Carton Peak,Packaging,3030,Yes,2026-11-28,2026-11-28
+PO195,2026-11-20,Harbor Haul,Logistics,2150,No,2026-12-02,2026-12-02
+PO196,2026-11-23,Deskline,Office supplies,350,Yes,2026-12-01,2026-11-30
+PO197,2026-11-24,Paperbay,Office supplies,220,No,2026-12-11,2026-12-11
+PO198,2026-11-26,Swiftlane Freight,Logistics,3060,No,2026-12-01,2026-11-30
+PO199,2026-11-27,Harbor Haul,Logistics,2040,Yes,2026-12-07,2026-12-07
+PO200,2026-11-30,Paperbay,Office supplies,680,Yes,2026-12-06,2026-12-05
